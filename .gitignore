@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+
+# Data files
+data/raw/
+data/processed/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model files
+*.pt
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
